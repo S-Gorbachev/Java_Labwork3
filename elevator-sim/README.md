@@ -1,5 +1,3 @@
-# Java_Labwork3
-# Лабораторная работа №3 по дисциплине "Программирование Java"
 # Симуляция работы лифтов в многоквартирном доме
 
 Многопоточная Java-симуляция работы нескольких лифтов в доме с N этажами.
@@ -33,20 +31,21 @@
 ---
 
 ## Структура проекта
-> ```
-> elevator-sim/
-> ├── README.md
-> └── src/
->     ├── Main.java
->     ├── Config.java
->     ├── Direction.java
->     ├── Passenger.java
->     ├── Request.java
->     ├── Elevator.java
->     ├── Dispatcher.java
->     ├── SimulationStats.java
->     └── ReportPrinter.java
-> ```
+
+```
+elevator-sim/
+├── README.md
+└── src/
+    ├── Main.java
+    ├── Config.java
+    ├── Direction.java
+    ├── Passenger.java
+    ├── Request.java
+    ├── Elevator.java
+    ├── Dispatcher.java
+    ├── SimulationStats.java
+    └── ReportPrinter.java
+```
 
 ---
 
@@ -54,7 +53,6 @@
 
 - **JDK 17+** (используются `switch`-выражения в `Direction.toString()`,
   `List.of(...)`, `CopyOnWriteArrayList` и т.д.).
-- **Maven 3.8+** — опционально, для сборки через `pom.xml`.
 - Любая IDE (IntelliJ IDEA, Eclipse, VS Code) — опционально.
 
 ---
@@ -101,11 +99,11 @@
 
 ### Вариант 1. Через IDE
 
-1. Откройте папку проекта в IntelliJ IDEA / Eclipse.
-2. Убедитесь, что JDK ≥ 17 подключён.
-3. Запустите `Main.main()`.
+1. Открой папку проекта в IntelliJ IDEA / Eclipse.
+2. Убедись, что JDK ≥ 17 подключён.
+3. Запусти `Main.main()`.
 
-### Вариант 2. Через `javac`/`java` (без Maven)
+### Вариант 2. Через `javac`/`java`
 
 Из корня проекта:
 
@@ -113,6 +111,8 @@
 javac -d out src/*.java
 java -cp out Main
 ```
+
+---
 
 ## Пример вывода
 
